@@ -50,14 +50,14 @@
       </page>
         <page
 		    name="%VPE_Templates"
-			category="org.jboss.tools.vpe.editor"
+			category="org.jboss.tools.common.xstudio.editors"
 			class="org.jboss.tools.jst.web.ui.editor.pref.template.VPETemplatePreferencePage"
 			id="org.jboss.tools.jsf.ui.editor.pref.template">
 			<keywordReference id="org.eclipse.wst.html.ui.templates"/>
 		</page>
         <page
 		    name="%ContentAssist"
-			category="org.jboss.tools.vpe.editor"
+			category="org.jboss.tools.common.xstudio.editors"
 			class="org.jboss.tools.jst.web.ui.internal.preferences.ContentAssistPreferencePage"
 			id="org.jboss.tools.jsf.ui.editor.pref.contentassist">
 		</page>
