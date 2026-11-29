@@ -33,7 +33,6 @@ Require-Bundle: org.eclipse.ui;bundle-version="3.7.0",
  org.jdom;bundle-version="1.1.1",
  org.eclipse.core.net;bundle-version="1.2.200",
  org.apache.commons.httpclient,
- org.apache.commons.io,
  org.eclipse.jst.jsf.facelet.ui;bundle-version="1.3.0"
 Bundle-ActivationPolicy: lazy
 Bundle-RequiredExecutionEnvironment: JavaSE-11
@@ -56,5 +55,6 @@ Export-Package: org.jboss.tools.jst.web.kb,
  org.jboss.tools.jst.web.kb.require,
  org.jboss.tools.jst.web.kb.taglib
 Bundle-ClassPath: .
-Import-Package: org.eclipse.search.ui.text
+Import-Package: org.eclipse.search.ui.text,
+ org.apache.commons.io
 Eclipse-BundleShape: dir

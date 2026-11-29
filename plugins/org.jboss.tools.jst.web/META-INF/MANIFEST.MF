@@ -60,5 +60,5 @@ Export-Package:
  org.jboss.tools.jst.web.validation,
  org.jboss.tools.jst.web.webapp.model,
  org.jboss.tools.jst.web.webapp.model.handlers
-Bundle-RequiredExecutionEnvironment: JavaSE-1.6
+Bundle-RequiredExecutionEnvironment: JavaSE-11
 
