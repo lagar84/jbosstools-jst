@@ -15,6 +15,7 @@ import java.util.List;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.geometry.Dimension;
 import org.eclipse.gef.internal.ui.palette.editparts.DrawerFigure;
+import org.eclipse.gef.ui.palette.PaletteColorProvider;
 import org.eclipse.swt.widgets.Control;
 
 
@@ -26,7 +27,7 @@ import org.eclipse.swt.widgets.Control;
  */
 public class CustomDrawerFigure extends DrawerFigure {
 	public CustomDrawerFigure(final Control control) {
-		super(control);
+		super(control, PaletteColorProvider.INSTANCE);
 	}
 	public Dimension getMinimumSize(int wHint, int hHint) {
 		/*

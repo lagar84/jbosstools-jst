@@ -110,18 +110,18 @@ public class MobileDrawerEditPart extends CustomDrawerEditPart {
 		    		tf.setText(message);
 		    		messageLabel.add(tf);
 					
-					storedLayout = getDrawerFigure().getScrollpane().getContents().getLayoutManager();
+					storedLayout = getFigure().getScrollpane().getContents().getLayoutManager();
 					GridLayout layout = new GridLayout(1, false);
 					layout.setConstraint(messageLabel, new GridData(GridData.FILL_HORIZONTAL));
 					
-					getDrawerFigure().getScrollpane().getContents().setLayoutManager(layout);
+					getFigure().getScrollpane().getContents().setLayoutManager(layout);
 					
 				}
-				getDrawerFigure().getScrollpane().getContents().add(messageLabel);
+				getFigure().getScrollpane().getContents().add(messageLabel);
 			}else{
 				if(messageLabel != null){
-					getDrawerFigure().getScrollpane().getContents().remove(messageLabel);
-					getDrawerFigure().getScrollpane().getContents().setLayoutManager(storedLayout);
+					getFigure().getScrollpane().getContents().remove(messageLabel);
+					getFigure().getScrollpane().getContents().setLayoutManager(storedLayout);
 					messageLabel = null;
 				}
 			}

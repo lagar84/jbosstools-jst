@@ -28,7 +28,7 @@ import org.eclipse.gef.AccessibleEditPart;
 import org.eclipse.gef.DragTracker;
 import org.eclipse.gef.Request;
 import org.eclipse.gef.RequestConstants;
-import org.eclipse.gef.internal.ui.palette.PaletteColorUtil;
+import org.eclipse.gef.ui.palette.PaletteColorProvider;
 import org.eclipse.gef.internal.ui.palette.editparts.IPaletteStackEditPart;
 import org.eclipse.gef.internal.ui.palette.editparts.PinnablePaletteStackEditPart;
 import org.eclipse.gef.palette.PaletteEntry;
@@ -267,14 +267,14 @@ public class MobileToolEntryEditPart extends PaletteEditPart {
 				ButtonModel model = getModel();
 
 				if (model.isSelected()) {
-					graphics.setBackgroundColor(PaletteColorUtil
-							.getSelectedColor());
+					graphics.setBackgroundColor(PaletteColorProvider.INSTANCE
+							.getListSelectedBackgroundColor());
 					graphics.fillRoundRectangle(
 							getSelectionRectangle(getLayoutSetting(),
 									customLabel), 3, 3);
 				} else if (model.isMouseOver() || showHoverFeedback) {
-					graphics.setBackgroundColor(PaletteColorUtil
-							.getHoverColor());
+					graphics.setBackgroundColor(PaletteColorProvider.INSTANCE
+							.getListHoverBackgroundColor());
 					graphics.fillRoundRectangle(
 							getSelectionRectangle(getLayoutSetting(),
 									customLabel), 3, 3);
